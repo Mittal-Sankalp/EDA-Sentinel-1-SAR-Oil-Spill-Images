@@ -5,6 +5,10 @@
 
 An exploratory data analysis (EDA) of Sentinel-1 satellite radar images, asking one question: **can simple pixel statistics tell real oil spills apart from natural look-alikes?**
 
+Name: Sankalp Mittal
+
+Reg. No.: 26BIT0031
+
 ## Background
 
 Synthetic Aperture Radar (SAR) images the sea surface by recording how much radar signal bounces back to the satellite. Rough, wavy water scatters a lot of signal back and looks bright. Oil damps the small waves, leaving a smooth patch that looks dark. Natural calm zones, such as low-wind areas and algae blooms, are smooth too, so they can look just like oil. This makes automatic oil spill detection hard.
